@@ -23,9 +23,9 @@
 <tr><td>AI ওস্তাদকে লেখা প্রশ্ন</td><td>প্রশ্নের উত্তর দেওয়া</td><td>আমাদের সার্ভারে</td></tr>
 <tr><td>ক্র্যাশ রিপোর্ট</td><td>অ্যাপের ত্রুটি ঠিক করা</td><td>আমাদের সার্ভারে — শুধু অ্যাপ ও Android-এর সংস্করণ, ফোনের মডেল আর ত্রুটির বিবরণ; নাম বা রেকর্ডিং নয়</td></tr>
 <tr><td>নোটিফিকেশন টোকেন</td><td>ওস্তাদের উত্তর ও রিমাইন্ডারের নোটিফিকেশন</td><td>Google Firebase Cloud Messaging ও আমাদের সার্ভার</td></tr>
-<tr><td>অবস্থান (লোকেশন) — শুধু "কাছের মসজিদ" খুললে</td><td>কাছের মসজিদ খুঁজে দেখানো</td><td>প্রায় ১০০ মিটারে গোল করে আমাদের সার্ভারে পাঠানো হয়, শুধু সেই উত্তরের জন্য — জমা রাখা বা লগ করা হয় না। সার্ভার OpenStreetMap-কে শুধু প্রায় ২ কিমি এলাকার কেন্দ্র জানায়। ম্যাপের ছবি OpenStreetMap-এর সার্ভার থেকে আসে, তাই তারা দেখে কোন এলাকার ম্যাপ খোলা হলো। শেষ খোঁজা তালিকা শুধু ফোনে থাকে।</td></tr>
+<tr><td>অবস্থান (লোকেশন) — শুধু অনুমতি দিলে</td><td>কাছের মসজিদ খুঁজে দেখানো, আর হোমে নিকটতম মসজিদে হেঁটে কত মিনিট</td><td>প্রায় ১০০ মিটারে গোল করে আমাদের সার্ভারে পাঠানো হয়, শুধু সেই উত্তরের জন্য — জমা রাখা বা লগ করা হয় না। সার্ভার OpenStreetMap-কে শুধু প্রায় ২ কিমি এলাকার কেন্দ্র জানায়। ম্যাপের ছবি OpenStreetMap-এর সার্ভার থেকে আসে, তাই তারা দেখে কোন এলাকার ম্যাপ খোলা হলো। শেষ খোঁজা তালিকা শুধু ফোনে থাকে।</td></tr>
 </table>
-<p>অনুশীলনের রিমাইন্ডার ও নামাজের সময়ের সতর্কতা ফোনের ভেতরেই চলে (নামাজের সময় আপনার বেছে নেওয়া জেলা থেকে হিসাব হয়, লোকেশন থেকে নয়)। অবস্থানের অনুমতি চাওয়া হয় শুধু "কাছের মসজিদ" পাতা খুললে, আর ব্যবহার হয় শুধু সেই পাতা খোলা থাকা অবস্থায় — কখনো পেছনে নয়। অনুমতি না দিলেও অ্যাপের বাকি সব চলে। আমরা কনট্যাক্ট বা ছবি নিই না।</p>
+<p>অনুশীলনের রিমাইন্ডার ও নামাজের সময়ের সতর্কতা ফোনের ভেতরেই চলে (নামাজের সময় আপনার বেছে নেওয়া জেলা থেকে হিসাব হয়, লোকেশন থেকে নয়)। অবস্থানের অনুমতি চাওয়া হয় শুধু "কাছের মসজিদ" পাতা খুললে। অনুমতি দিলে অবস্থান ব্যবহার হয় ওই পাতা খোলা থাকলে, আর হোম খুললে একবার — ফোনের জানা শেষ অবস্থান বা Wi-Fi/মোবাইল নেটওয়ার্ক থেকে (GPS নয়), নিকটতম মসজিদের হাঁটার সময় দেখাতে। কখনো পেছনে নয়। অনুমতি না দিলেও অ্যাপের বাকি সব চলে। আমরা কনট্যাক্ট বা ছবি নিই না।</p>
 <h2>শেয়ার করা</h2>
 <p>আমরা কোনো তথ্য বিক্রি করি না, বিজ্ঞাপনের জন্য কারও সাথে শেয়ার করি না। শুধু অ্যাপ চালানোর জন্য যেসব সেবাদাতা আমাদের হয়ে কাজ করে (ক্লাউড সার্ভার, SMS, Google Firebase) তারা প্রয়োজনীয় তথ্য পায়। "কাছের মসজিদ"-এর মসজিদের তথ্য ও ম্যাপ OpenStreetMap থেকে আসে (© OpenStreetMap contributors)। আপনি নিজে ওস্তাদের কাছে পাঠালে সেই রেকর্ডিং ওস্তাদ শুনতে পান।</p>
 <h2>শিশুদের তথ্য</h2>
@@ -33,7 +33,7 @@
 <h2>নিরাপত্তা ও সংরক্ষণ</h2>
 <p>সব তথ্য এনক্রিপ্ট করা সংযোগে (HTTPS) পাঠানো হয়। যাচাইয়ের জন্য পাঠানো রেকর্ডিং যাচাই শেষে রাখা হয় না, যদি না আপনি সেটা ওস্তাদের কাছে পাঠান। ব্যতিক্রম: আমাদের আমন্ত্রিত টেস্টাররা (প্রাপ্তবয়স্ক, লগইন করা) প্রোফাইলে "রেকর্ডিং দিয়ে সবক উন্নত করুন" নিজে চালু করলে তাঁদের পড়ার রেকর্ডিং, কী পড়তে বলা হয়েছিল আর যাচাইয়ের ফল যাচাইয়ের মান বাড়ানোর জন্য রাখা হয় — নাম বা ফোন নম্বর ছাড়া। এটি শুরুতে বন্ধ থাকে, যেকোনো সময় বন্ধ করা যায়, আর শিশুদের (সহজ মোড) রেকর্ডিং কখনো এভাবে রাখা হয় না। মুছে ফেলতে চাইলে আমাদের জানান। অ্যাকাউন্টের তথ্য থাকে যতদিন অ্যাকাউন্ট আছে।</p>
 <h2>তথ্য মোছা</h2>
-<p>অ্যাকাউন্ট ও সংশ্লিষ্ট সব তথ্য মুছতে <a href="/qul/delete-account.html">অ্যাকাউন্ট মোছার পাতা</a> দেখুন। অ্যাপের ভেতরে: প্রোফাইল → "অ্যাকাউন্ট মুছুন"। লগইন না করে ব্যবহার করলে অ্যাপ আনইনস্টল করলেই ফোনের সব তথ্য মুছে যায়।</p>
+<p>অ্যাকাউন্ট ও সংশ্লিষ্ট সব তথ্য মুছতে <a href="/qul/delete-account.html">অ্যাকাউন্ট মোছার পাতা</a> দেখুন। অ্যাপের ভেতরে: অগ্রগতি → প্রোফাইল → "অ্যাকাউন্ট মুছুন"। লগইন না করে ব্যবহার করলে অ্যাপ আনইনস্টল করলেই ফোনের সব তথ্য মুছে যায়।</p>
 <h2>যোগাযোগ</h2>
 <p>Sobok (সবক), ঢাকা, বাংলাদেশ · ইমেইল: <a href="mailto:masumcsepust@gmail.com">masumcsepust@gmail.com</a></p>
 </section>
@@ -55,9 +55,9 @@
 <tr><td>Questions to the AI Ostad</td><td>Answering them</td><td>Our server</td></tr>
 <tr><td>Crash reports</td><td>Fixing bugs</td><td>Our server — app and Android version, device model and the error only; never names or recordings</td></tr>
 <tr><td>Notification token</td><td>Ostad replies and reminders</td><td>Google Firebase Cloud Messaging and our server</td></tr>
-<tr><td>Location — only when you open "Nearby mosques"</td><td>Finding the mosques near you</td><td>Rounded to about 100 m and sent to our server for that one answer — never stored or logged. Our server tells OpenStreetMap only the centre of a ~2 km area. Map images are loaded from OpenStreetMap's servers, which therefore see which map area is shown. The last list found is kept only on the phone.</td></tr>
+<tr><td>Location — only if you allow it</td><td>Finding the mosques near you, and the walking time to the nearest one on Home</td><td>Rounded to about 100 m and sent to our server for that one answer — never stored or logged. Our server tells OpenStreetMap only the centre of a ~2 km area. Map images are loaded from OpenStreetMap's servers, which therefore see which map area is shown. The last list found is kept only on the phone.</td></tr>
 </table>
-<p>Practice reminders and prayer-time alerts run on the phone (prayer times come from the district you choose, not from your location). Location permission is asked only when you open "Nearby mosques" and is used only while that screen is open — never in the background. Everything else works without it. We do not collect contacts or photos.</p>
+<p>Practice reminders and prayer-time alerts run on the phone (prayer times come from the district you choose, not from your location). Location permission is asked only when you open "Nearby mosques". Once allowed, location is used while that screen is open and once when Home opens — from the position the phone already knows or from Wi-Fi/mobile networks (not GPS), to show the walking time to the nearest mosque. Never in the background. Everything else works without it. We do not collect contacts or photos.</p>
 <h2>Sharing</h2>
 <p>We do not sell data or share it for advertising. Service providers that run the app on our behalf (cloud hosting, SMS, Google Firebase) receive only what they need. The mosque data and map in "Nearby mosques" come from OpenStreetMap (© OpenStreetMap contributors). A recording you send to an ostad is heard by that ostad.</p>
 <h2>Children</h2>
@@ -65,7 +65,7 @@
 <h2>Security and retention</h2>
 <p>All data travels over encrypted connections (HTTPS). Recordings sent for checking are not kept after the check unless you send them to an ostad. The one exception: invited adult testers who are signed in may turn on "Help improve Sobok with recordings" in their profile; then their recordings, what they were asked to read and the check result are kept to improve the checker, without their name or phone number. It is off by default, can be turned off at any time, and children's recordings (easy mode) are never kept this way. Ask us to delete them at any time. Account data is kept while the account exists.</p>
 <h2>Deleting your data</h2>
-<p>See the <a href="/qul/delete-account.html">account deletion page</a>, or in the app: Profile → "Delete account". Without an account, uninstalling the app removes everything on the phone.</p>
+<p>See the <a href="/qul/delete-account.html">account deletion page</a>, or in the app: Progress → Profile → "Delete account". Without an account, uninstalling the app removes everything on the phone.</p>
 <h2>Contact</h2>
 <p>Sobok (সবক), Dhaka, Bangladesh · Email: <a href="mailto:masumcsepust@gmail.com">masumcsepust@gmail.com</a></p>
 </section>
